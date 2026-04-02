@@ -1,0 +1,7 @@
+[MESSAGES CONTROL]
+# Allow intentional empty bodies (e.g. abstract stubs, test placeholders).
+disable = unnecessary-pass,
+    missing-function-docstring
+
+[FORMAT]
+max-line-length = 320

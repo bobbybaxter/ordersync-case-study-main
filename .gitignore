@@ -1,0 +1,33 @@
+# Virtual environment (local installs; not part of the assignment)
+venv/
+
+# Bytecode from running Python / pytest
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Env
+venv/
+env/
+ENV/
